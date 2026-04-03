@@ -1,9 +1,9 @@
 class Devlycli < Formula
   desc "CLI companion for the Devly menu-bar app"
   homepage "https://devly.techfixpro.net"
-  url "https://github.com/aarush67/devly-releases/releases/download/v0.0.2/DevlyCLI-v0.0.2-macos.tar.gz"
-  sha256 "9836e2a70d27e90ed1d74b17809e466acda8401120ea0b7b09cc3d7c161f2099"
-  version "0.0.2"
+  url "https://github.com/aarush67/devly-releases/releases/download/v2.0.0/DevlyCLI-v2.0.0-macos.tar.gz"
+  sha256 "ed3ca0157e4c77ef798ce4ec372745218003b93f01759bcb4931b259e8d52df7"
+  version "2.0.0"
 
   def install
     bin.install "DevlyCLI" => "devly"
